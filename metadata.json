@@ -1,0 +1,6 @@
+{
+  "name": "The Literary Haven",
+  "description": "Every Book Opens a New World. An editorial online bookstore featuring curated collections across 16 genres, personalized reading spaces, admin analytics, and Lumi, an AI reading companion powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
